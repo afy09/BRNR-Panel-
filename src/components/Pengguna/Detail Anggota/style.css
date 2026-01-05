@@ -1,0 +1,12 @@
+.card-kta {
+  background: url("../icon/card-ktad.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+/* 
+@media only screen and (max-width: 600px) {
+  body {
+    background: none;
+    margin-top: -50px;
+  }
+} */
